@@ -1,0 +1,82 @@
+body {
+  background-color: rgb(193, 236, 163);
+  font-family: "Savate", sans-serif;
+  text-align: center;
+  padding: 1rem;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+button {
+  font-family: "Savate", sans-serif;
+  font-size: 18px;
+  background-color: darkgreen;
+  color: white;
+  border-radius: 30px;
+  padding: 0.6rem 1.5rem;
+  margin: 0.5rem;
+  outline: none;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #444;
+}
+
+.cards {
+  position: relative;
+  width: 100%;
+  max-width: 320px;
+  margin: 2rem auto;
+  height: 420px;
+}
+
+.swipe-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.location-card {
+  width: 100%;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  padding: 1rem;
+  margin-bottom: 1vh;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.location-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+#authSection {
+  margin-bottom: 1rem;
+}
+.auth-box {
+  margin: 1rem auto;
+}
+
+.auth-box input {
+  padding: 0.4rem;
+  margin: 0.2rem;
+  border-radius: 6px;
+  border: 1px solid #bbb;
+}
+
+.controls {
+  margin-top: 1rem;
+}
+
